@@ -326,7 +326,7 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
 .safe-wrapper{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:0px}
 .safe-card{background:#e9ecf6;padding:70px;border-radius:6px;position:relative}
 .safe-script{font-family:'Great Vibes',cursive;font-size:34px;color:#1d1d1d;display:block;margin-bottom:10px}
-.safe-title{font-size:54px;line-height:1.05;margin-bottom:20px}
+.safe-title{font-size:54px;line-height:1.05;margin-bottom:40px;margin-top: -20px;}
 .safe-text{color:#6f7782;line-height:1.8;margin-bottom:30px;max-width:480px}
 .safe-img{
   height:600px;
@@ -346,7 +346,7 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
 .services-title{
   text-align:center;
   font-size:42px;
-  margin-bottom:70px;
+  margin-bottom:20px;
   letter-spacing:2px;
 }
 
@@ -537,12 +537,10 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
 
 @media(max-width:900px){
 
-
 .doctor-slider .container{
   display:flex;
   flex-direction:column;
 }
-
 
 .slider-head{
   order:1;
@@ -550,11 +548,9 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
   align-items:flex-start;
 }
 
-
 .doctor-track{
   order:2;
 }
-
 
 .slider-nav{
   order:3;
@@ -584,7 +580,6 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
   color:white;
 }
 
-
 .doctor-track{
   display:flex;
   gap:25px;
@@ -599,7 +594,12 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
   padding:45px 50px 50px; 
   border-radius:14px;
   position:relative;
-  overflow:visible; 
+  overflow:visible;
+
+  
+  display:flex;
+  flex-direction:column;
+  text-align:center;
 }
 
 .avatar{
@@ -622,8 +622,19 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
 }
 
 .small{font-size:13px;color:#6f7782}
+
 .doctor-card h3{margin:5px 0 10px}
-.doctor-card p{color:#6f7782;margin-bottom:18px}
+
+.doctor-card p{
+  color:#6f7782;
+  margin-bottom:18px;
+  flex-grow:1; 
+}
+
+.doctor-card .btn-primary{
+  margin-top:auto;
+  align-self:center;
+}
 
 .btn-primary.sm{
   padding:10px 18px;
@@ -906,7 +917,11 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
 
 }
 
-
+.footer-logo{
+width:150px;
+height:auto;
+margin-bottom:10px;
+}
 .safe-card,
 .safe-img{
   opacity:0;
@@ -1060,6 +1075,147 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
 
 }
 
+
+.service-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    height: 100%;
+}
+
+.service-card h3{
+    margin-top: 20px; 
+}
+
+.service-card p{
+    margin: 15px 0 25px;
+}
+
+.service-card .btn-primary{
+    margin-top: auto; 
+}
+
+
+
+.doctor-modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+z-index:999;
+padding:20px;
+
+}
+
+.modal-content{
+background:#fff;
+max-width:750px;
+width:100%;
+border-radius:14px;
+padding:40px;
+position:relative;
+max-height:90vh;
+overflow-y:auto;
+box-shadow:0 20px 60px rgba(0,0,0,0.25);
+animation:modalFade .3s ease;
+text-align:left;
+}
+
+@keyframes modalFade{
+from{
+opacity:0;
+transform:scale(.9);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.modal-img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin:0 auto 20px auto;
+display:block;
+border:4px solid #f1f1f1;
+}
+
+.modal-content h2{
+margin-bottom:10px;
+font-size:24px;
+}
+
+.modal-role{
+color:#6b6b6b;
+font-weight:500;
+margin-bottom:20px;
+display:block;
+}
+
+.modal-content p{
+line-height:1.7;
+color:#444;
+text-align:left;
+}
+
+.close{
+position:absolute;
+top:15px;
+right:20px;
+font-size:28px;
+cursor:pointer;
+color:#333;
+transition:0.2s;
+}
+
+.close:hover{
+color:#000;
+}
+
+.modal-content ul{
+margin-top:20px;
+padding-left:20px;
+text-align:left;
+}
+
+.modal-content li{
+margin-bottom:8px;
+color:#555;
+}
+
+a{
+text-decoration:none;
+}
+.read-more{
+text-decoration:none;
+}
+
+.read-more{
+text-decoration:none;
+color:#0f0f0f;
+font-weight:500;
+}
+
+
+.section{
+  padding:20px 0;
+}
+
+@media(max-width:900px){
+
+.section{
+  padding:20px 0;
+}
+
+}
 </style>
 </head>
 <body>
@@ -1086,7 +1242,7 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
               
               <nav class="menu" id="menu">
                 <a href="#pocetna">Početna</a>
-                <a href="#about-text">O nama</a>
+                <a href="onama.html">O nama</a>
                 <a href="#doctor-slider">Specijalisti</a>
                 <a href="#gallery">Galerija</a>
                 <a class="cta-mobile" href="#appointment">Zakaži pregled</a>
@@ -1097,7 +1253,7 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
           
             </div>
           </header>
-<section class="hero">
+<section class="hero" id="pocetna">
     <div class="hero-container">
   
       <div class="hero-text">
@@ -1135,8 +1291,8 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
     <div class="safe-card">
       <span class="safe-script">vaše zdravlje</span>
       <div class="safe-title">u sigurnim<br>rukama</div>
-      <p class="safe-text">Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
-      <a class="btn-primary" href="#">LOREM IPSUM</a>
+      <p class="safe-text">HIRURGIJA Dr Eli je moderna bolnica sa poliklinikom, specijalizovana za oblast opšte i laparoskopske hirurgije, ginekologije i ultrazvučne dijagnostike. Naš tim čine iskusni ljekari i medicinsko osoblje posvećeni pružanju sigurne, kvalitetne i savremene zdravstvene usluge svakom pacijentu.</p>
+      <a class="btn-primary" href="onama.html">O nama</a>
     </div>
     <div class="safe-img"></div>
   </div>
@@ -1145,60 +1301,123 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
 <section class="services">
     <div class="container">
   
-      <h2 class="services-title">LOREM IPSUM</h2>
+      <h2 class="services-title">Usluge</h2>
   
       <div class="services-grid">
   
         <div class="service-card reveal">
             <div class="service-img img1"></div>
-          <h3>Lorem Ipsum</h3>
+          <h3>Hirurgija</h3>
           <p>
-            Lorem Ipsum has been the industry's standard text ever since the 1500s,
-            when an unknown printer scrambled a galley of type.
+            Naš hirurški tim pruža savremene i sigurne operativne zahvate uz primjenu moderne medicinske opreme i metoda.
           </p>
-          <a href="#" class="btn-primary">LOREM IPSUM</a>
+          <a class="btn-primary" onclick="openModal('hirurgija')">Pročitaj više...</a>
         </div>
   
         <div class="service-card reveal">
             <div class="service-img img2"></div>
-          <h3>Lorem Ipsum</h3>
+          <h3>Ginekologija</h3>
           <p>
-            Lorem Ipsum has been the industry's standard text ever since the 1500s,
-            when an unknown printer scrambled a galley of type.
+            Odjel ginekologije pruža kompletnu zdravstvenu zaštitu žena, uključujući preventivne preglede, dijagnostiku i liječenje ginekoloških oboljenja.
           </p>
-          <a href="#" class="btn-primary">LOREM IPSUM</a>
+          <a class="btn-primary" onclick="openModal('ginekologija')">Pročitaj više...</a>
         </div>
   
         <div class="service-card reveal">
             <div class="service-img img3"></div>
-          <h3>Lorem Ipsum</h3>
+          <h3>Radiologija</h3>
           <p>
-            Lorem Ipsum has been the industry's standard text ever since the 1500s,
-            when an unknown printer scrambled a galley of type.
+            Radiologija omogućava preciznu dijagnostiku uz pomoć savremenih uređaja za snimanje i analizu.
           </p>
-          <a href="#" class="btn-primary">LOREM IPSUM</a>
+          <a class="btn-primary" onclick="openModal('radiologija')">Pročitaj više...</a>
         </div>
   
       </div>
     </div>
   </section>
 
+
+  <div class="doctor-modal" id="modal-ginekologija">
+    <div class="modal-content">
+  
+      <span class="close" onclick="closeModal('ginekologija')">&times;</span>
+  
+      <h2>Ginekologija</h2>
+  
+      <ul>
+        <li>preventivni pregled u toku trudnoće</li>
+        <li>prenatalno određivanje kariotipa fetusa iz ćelija plodove vode</li>
+        <li>ultrazvučni pregled u toku trudnoće 4D</li>
+        <li>kolposkopija</li>
+        <li>incizije i drenaža bartolinijeve žlijezde</li>
+        <li>pregledi i savjetovanje 6 nedjelja nakon porođaja</li>
+        <li>pregledi i savjetovanja nakon spontanog ili dozvoljenog abortusa</li>
+        <li>pregledi i savjetovanja 3 nedjelje nakon ekstrauterinog graviditeta</li>
+        <li>preventivni pregled sa savjetovanjem žena u reproduktivnom dobu</li>
+        <li>prvi pregled žena</li>
+        <li>biopsija grlica</li>
+        <li>punkcija ciste</li>
+        <li>postavljanje spirale</li>
+        <li>uklanjane spirale</li>
+      </ul>
+  
+    </div>
+  </div>
+  <div class="doctor-modal" id="modal-radiologija">
+    <div class="modal-content">
+  
+      <span class="close" onclick="closeModal('radiologija')">&times;</span>
+  
+      <h2>Radiologija (Ultrazvuk)</h2>
+  
+      <ul>
+        <li>abdomena i male karlice</li>
+        <li>štitastih i paraštitastih žlijezda</li>
+        <li>vrata</li>
+        <li>pazušnih regija</li>
+        <li>prepona</li>
+        <li>krvnih sudova vrata</li>
+        <li>krvnih sudova gornjih i donjih ekstremiteta</li>
+        <li>dojki</li>
+        <li>mekih tkiva</li>
+      </ul>
+  
+    </div>
+  </div>
+
+  <div class="doctor-modal" id="modal-hirurgija">
+    <div class="modal-content">
+  
+      <span class="close" onclick="closeModal('hirurgija')">&times;</span>
+  
+      <h2>Hirurgija</h2>
+  
+      <ul>
+        <li>pregled specijaliste opšte hirurgije</li>
+        <li>hirurško uklanjanje benignih promjena na koži</li>
+        <li>operacija uraslog nokta</li>
+        <li>obrada i zbrinjavanje rana</li>
+        <li>uklanjanje lipoma i ateroma</li>
+        <li>incizija i drenaža apscesa</li>
+        <li>hirurško liječenje hernije (kile)</li>
+        <li>laparoskopske hirurške procedure</li>
+        <li>kontrolni pregledi nakon operativnih zahvata</li>
+      </ul>
+  
+    </div>
+  </div>
   <section class="about-text">
     <div class="container">
   
-      <h2>Lorem Ipsum</h2>
+      <h2>O nama</h2>
   
       <div class="about-content">
-        <p>
-          There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.
-        </p>
-  
-        <p>
-          There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc.
+       <p>U okviru bolnice sa poliklinikom moguće je obaviti sve vrste hirurških, ginekoloških i radioloških (ultrazvučnih) pregleda na jednom mjestu, uz savremenu opremu i visok standard medicinske njege.
+        Naš cilj je da pacijentima pružimo sigurnost, stručnost i povjerenje – od prvog pregleda do potpunog oporavka.
         </p>
       </div>
   
-      <a href="#" class="btn-primary">LOREM IPSUM</a>
+      <a href="onama.html" class="btn-primary">O nama</a>
   
     </div>
   </section>
@@ -1210,13 +1429,13 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
       </div>
   </section>
 
-  <section class="doctor-slider">
+  <section class="doctor-slider" id="doctor-slider">
     <div class="container">
   
       <div class="slider-head">
         <div>
-          <h2>Lorem Ipsum Has Been</h2>
-          <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+          <h2>Specijalisti</h2>
+          <p>Upoznajte naš medicinski tim</p>
         </div>
   
         <div class="slider-nav">
@@ -1224,97 +1443,382 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
           <button class="next">›</button>
         </div>
       </div>
+
+      <div class="slider-nav mobile-nav"> <button class="prev">‹</button> <button class="next">›</button> </div>
   
-      <div class="slider-nav mobile-nav">
-        <button class="prev">‹</button>
-        <button class="next">›</button>
-      </div>
       <div class="doctor-track" id="doctorTrack">
   
-        
-        <div class="doctor-card">
-          <div class="avatar"></div>
-          <div class="quote">“</div>
-          <span class="small">Lorem</span>
-          <h3>Lorem Ipsum Lorem</h3>
-          <p>Lorem Ipsum is simply random text. It has roots in a piece of classical Latin literature.</p>
-          <a href="#" class="btn-primary sm">LOREM IPSUM HAS BEEN</a>
-        </div>
   
-        <div class="doctor-card">
-          <div class="avatar"></div>
-          <div class="quote">“</div>
-          <span class="small">Lorem</span>
-          <h3>Lorem Ipsum Lorem</h3>
-          <p>Lorem Ipsum is simply random text. It has roots in a piece of classical Latin literature.</p>
-          <a href="#" class="btn-primary sm">LOREM IPSUM HAS BEEN</a>
-        </div>
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr Eldin Lamežević</h3>
+  <p>specijalista opšte hirurgije i osnivača ZU Bolnica sa poliklinikom Hirurgija Dr Eli.⠀</p>
+  <a href="#" class="btn-primary sm" onclick="openModal('eldin');return false;">Pročitaj više...</a>
+  </div>
   
-        <div class="doctor-card">
-          <div class="avatar"></div>
-          <div class="quote">“</div>
-          <span class="small">Lorem</span>
-          <h3>Lorem Ipsum Lorem</h3>
-          <p>Lorem Ipsum is simply random text. It has roots in a piece of classical Latin literature.</p>
-          <a href="#" class="btn-primary sm">LOREM IPSUM HAS BEEN</a>
-        </div>
   
-        <div class="doctor-card">
-          <div class="avatar"></div>
-          <div class="quote">“</div>
-          <span class="small">Lorem</span>
-          <h3>Lorem Ipsum Lorem</h3>
-          <p>Lorem Ipsum is simply random text. It has roots in a piece of classical Latin literature.</p>
-          <a href="#" class="btn-primary sm">LOREM IPSUM HAS BEEN</a>
-        </div>
-
-        <div class="doctor-card">
-            <div class="avatar"></div>
-            <div class="quote">“</div>
-            <span class="small">Lorem</span>
-            <h3>Lorem Ipsum Lorem</h3>
-            <p>Lorem Ipsum is simply random text. It has roots in a piece of classical Latin literature.</p>
-            <a href="#" class="btn-primary sm">LOREM IPSUM HAS BEEN</a>
-          </div>
-
-
-
-          <div class="doctor-card">
-            <div class="avatar"></div>
-            <div class="quote">“</div>
-            <span class="small">Lorem</span>
-            <h3>Lorem Ipsum Lorem</h3>
-            <p>Lorem Ipsum is simply random text. It has roots in a piece of classical Latin literature.</p>
-            <a href="#" class="btn-primary sm">LOREM IPSUM HAS BEEN</a>
-          </div>
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr. sci. med. Miodrag V. Pavličić</h3>
+  <p>Specijalista opšte i grudne hirurgije.</p>
+  <a href="#" class="btn-primary sm" onclick="openModal('pavlicic');return false;">Pročitaj više...</a>
+  </div>
+  
+  
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr. Ljiljana Bobić</h3>
+  <p>Specijalista anesteziologije sa reanimatologijom i kardioanesteziolog sa dugogodišnjim iskustvom.</p>  
+<a href="#" class="btn-primary sm" onclick="openModal('bobic');return false;">Pročitaj više...</a>
+  </div>
+  
+  
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr Ersan Bašović</h3>
+  <p>Specijalista ginekologije i akušerstva.⠀</p>
+  <a href="#" class="btn-primary sm" onclick="openModal('basovic');return false;">Pročitaj više...</a>
+  </div>
+  
+  
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr Dimitrije Burzan</h3>
+  <p>Specijalista opšte hirurgije.⠀</p>
+  <a href="#" class="btn-primary sm" onclick="openModal('burzan');return false;">Pročitaj više...</a>
+  </div>
+  
+  
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr Milutin Vuković</h3>
+  <p>Specijalista ginekologije i akušerstva </p>
+  <a href="#" class="btn-primary sm" onclick="openModal('vukovic');return false;">Pročitaj više...</a>
+  </div>
+  
+  
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr Dušanka Radović</h3>
+  <p>Specijalista radiologije </p>
+  <a href="#" class="btn-primary sm" onclick="openModal('radovic');return false;">Pročitaj više...</a>
+  </div>
+  
+  
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr Pavle Zonjić</h3>
+  <p>Specijalista anesteziologije sa reanimatologijom.</p>
+  <a href="#" class="btn-primary sm" onclick="openModal('zonjic');return false;">Pročitaj više...</a>
+  </div>
+  
+  
+  <div class="doctor-card">
+  <div class="avatar"></div>
+  <div class="quote">“</div>
+  <span class="small">Specijalista</span>
+  <h3>dr Igor Georgijev</h3>
+  <p>Specijalista plastične, rekonstruktivne i estetske hirurgije.⠀</p>
+  <a href="#" class="btn-primary sm" onclick="openModal('georgijev');return false;">Pročitaj više...</a>
+  </div>
+  
   
       </div>
     </div>
   </section>
 
 
+  
+  <div class="doctor-modal" id="modal-eldin">
+    <div class="modal-content">
+  
+      <span class="close" onclick="closeModal('eldin')">&times;</span>
+  
+      <img src="images/eldin.jpg" class="modal-img">
+  
+      <h2>dr Eldin Lamežević</h2>
+  
+      <span class="modal-role">
+      specijalista opšte hirurgije i osnivača ZU Bolnica sa poliklinikom Hirurgija Dr Eli.
+      </span>
+  
+      <p>
+      Rođen u Bijelom Polju, osnovno i srednje obrazovanje završio je u rodnom gradu, a Medicinski fakultet i specijalizaciju iz opšte hirurgije u Beogradu.
+  
+      Svoje dugogodišnje iskustvo gradio je najprije u bjelopoljskoj bolnici do 2013. godine, a zatim u Specijalnoj bolnici Codra, gdje je radio do 2025.
+  
+      Usavršavao se kroz rad sa istaknutim hirurzima u zemlji i inostranstvu, u oblastima klasične i laparoskopske hirurgije.
+  
+      Govori engleski jezik, ponosni je suprug i otac dvoje djece.
+  
+      Njegova poruka:
+      „Povjerenje pacijenata se ne podrazumijeva – ono se zaslužuje svakim danom i svakim postupkom.“
+      </p>
+  
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+<div class="doctor-modal" id="modal-pavlicic">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('pavlicic')">&times;</span>
+
+      <img src="images/pavlicic.jpg" class="modal-img">
+
+      <h2>dr. sci. med. Miodrag V. Pavličić</h2>
+
+      <span class="modal-role">
+      Više od tri decenije iskustva, impresivna stručnost i ljudski pristup pacijentima izdvajaju ga kao jednog od najcijenjenijih hirurga u regionu. 
+
+      Uspješno se bavi hirurgijom vrata, štitaste žlijezde, dojke, jednjaka, pluća, želuca, pankreasa i debelog crijeva, kao i rekonstruktivnom i minimalno invazivnom hirurgijom. 
+
+      Dodatno se usavršavao u Kanadi, SAD-u, Japanu, Engleskoj i Nemačkoj – sa fokusom na najkompleksnije onkološke hirurške procedure. 
+
+      Njegova poruka: 
+
+      „Vrhunska medicina zahtijeva znanje, ali i povjerenje – a ono se gradi svakim razgovorom, svakim zahvatom, svakim ozdravljenjem.“
+      </span>
+
+      <p>
+      
+      </p>
+
+  </div>
+</div>
+      <div class="doctor-modal" id="modal-bobic">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('bobic')">&times;</span>
+
+      <img src="images/bobic.jpg" class="modal-img">
+
+      <h2>dr. Ljiljana Bobić</h2>
+
+      <span class="modal-role">
+      Specijalista anesteziologije sa reanimatologijom i kardioanesteziolog sa dugogodišnjim iskustvom.
+      </span>
+
+      <p>
+      Medicinski fakultet završila je na Univerzitetu u Novom Sadu 1981. godine, a specijalizaciju iz anestezije sa reanimacijom završila 1991. godine. Svoje bogato profesionalno iskustvo gradila je kroz rad na odjeljenju za anesteziju i reanimaciju, a potom i na Klinici za kardiohirurgiju, gdje se posvetila kardioanesteziji. 
+
+      Tokom karijere usavršavala se u renomiranim ustanovama u zemlji i inostranstvu – VMA Beograd, Pokrajinska bolnica Novi Sad, KC Ljubljana, Institut za KVB Dedinje, kao i u Italiji. Učesnica je brojnih evropskih i svjetskih kongresa iz oblasti anestezije, reanimacije i kardiotorakalne anestezije. 
+
+      Dobitnica je godišnje nagrade za postignute rezultate 2004. godine. 
+
+      Dr Bobić u naš tim donosi decenije iskustva, mirnoću u najzahtjevnijim situacijama i potpunu posvećenost bezbjednosti pacijenata. 
+
+      </p>
+
+  </div>
+</div>
+      <div class="doctor-modal" id="modal-basovic">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('basovic')">&times;</span>
+
+      <img src="images/basovic.jpg" class="modal-img">
+
+      <h2>dr Ersan Bašović</h2>
+
+      <span class="modal-role">
+      Specijalista ginekologije i akušerstva.
+      </span>
+
+      <p>
+Svoj put je započeo završetkom Medicinskog fakulteta u Podgorici 2016. godine. Prvo radno iskustvo sticao je kao pripravnik u Kliničkom centru Crne Gore, nakon čega je radio godinu dana u Hitnoj medicinskoj pomoći.
+</p>
+
+<p>
+Specijalizaciju iz ginekologije i akušerstva započinje 2018/2019. godine, a završava je u Beogradu - sa najvišom ocjenom. Danas je stalno zaposlen u KCCG, gdje nastavlja da gradi znanje i iskustvo u svakodnevnom radu s pacijentkinjama.
+</p>
+
+<p>
+Njegova posvećenost, temeljnost i ljubaznost prepoznaju se već pri prvom susretu - jer zdravlje žene zahtijeva pažnju, znanje i povjerenje.
+</p>
+
+  </div>
+</div>
+    <div class="doctor-modal" id="modal-burzan">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('burzan')">&times;</span>
+
+      <img src="images/burzan.jpg" class="modal-img">
+
+      <h2>dr Dimitrije Burzan</h2>
+
+      <span class="modal-role">
+      Specijalista opšte hirurgije.
+      </span>
+
+      <p>
+Rođen u Podgorici 1970. godine, dr Burzan medicini se posvetio još tokom školovanja u rodnom gradu, a Medicinski fakultet Univerziteta u Beogradu završio je 1997. Nakon višegodišnjeg iskustva u Službi hitne pomoći, specijalizaciju iz opšte hirurgije završio je na Vojnomedicinskoj akademiji, gdje je stekao snažnu bazu u opštoj i vaskularnoj hirurgiji.
+</p>
+
+<p>
+Dugogodišnji rad u Urgentnom centru i Klinici za hirurgiju Kliničkog centra Crne Gore donio mu je široko i dragocjeno iskustvo u najzahtjevnijim hirurškim situacijama. Od 2017. godine radi u privatnom sektoru, fokusiran na minimalno invazivne i laparoskopske procedure, savremene dijagnostičke metode i pristupe koji omogućavaju brži oporavak i odlične estetske rezultate.
+</p>
+
+<p>
+Redovan je učesnik brojnih stručnih edukacija i međunarodnih kongresa.
+</p>
+
+<p>
+U privatnom životu – suprug je i otac dvoje djece.
+</p>
+
+  </div>
+</div>
+  
+<div class="doctor-modal" id="modal-vukovic">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('vukovic')">&times;</span>
+
+      <img src="images/vukovic.jpg" class="modal-img">
+
+      <h2>dr Milutin Vuković</h2>
+
+      <span class="modal-role">
+      Specijalista ginekologije i akušerstva
+      </span>
+      <p>
+Nakon studija i specijalizacije u Beogradu, svoje znanje usavršavao je i kroz brojne edukacije iz ultrazvučne dijagnostike i kolposkopije. Karijeru je gradio u bolnicama u Bijelom Polju, Pančevu i danas u Kliničkom centru Crne Gore.
+</p>
+
+<p>
+Dr Vuković je poznat po empatičnom pristupu, strpljenju i stručnosti koja uliva povjerenje svakom ko se obrati za pomoć.
+</p>
+
+<p>
+Njegova poruka glasi: „U ginekologiji nema mjesta za rutinu – svaka pacijentkinja nosi svoju priču, a naš zadatak je da je saslušamo, razumijemo i pružimo najbolju moguću njegu.“
+</p>
+
+  </div>
+</div>
+  <div class="doctor-modal" id="modal-radovic">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('radovic')">&times;</span>
+
+      <img src="images/radovic.jpg" class="modal-img">
+
+      <h2>dr Dušanka Radović</h2>
+
+      <span class="modal-role">
+      Specijalista radiologije
+      </span>
+
+      <p>
+Kombinacija međunarodnog iskustva, stručnog znanja i empatije prema pacijentima čini je neprocjenjivim dijelom našeg tima. Dr Radović je svoje znanje usavršavala u Beogradu, Gracu, Ljubljani i Zagrebu, a posebnu pažnju posvećuje neinvazivnim i intervencijskim procedurama u savremenoj dijagnostici.
+</p>
+
+<p>
+Njen rad je obilježen pažnjom prema detaljima, jasnom komunikacijom i visokim profesionalnim standardima.
+</p>
+
+<p>
+Njena poruka glasi: „Radiologija je tiha, ali moćna grana medicine – ona pruža uvide koji mijenjaju živote.“
+</p>
+
+  </div>
+</div>
+  <div class="doctor-modal" id="modal-zonjic">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('zonjic')">&times;</span>
+
+      <img src="images/zonjic.jpg" class="modal-img">
+
+      <h2>dr Pavle Zonjić</h2>
+
+      <span class="modal-role">
+      Specijalista anesteziologije sa reanimatologijom.
+      </span>
+
+      <p>
+Rođen u Beranama, dr Zonjić je završio Medicinski fakultet u Kragujevcu, a prve profesionalne korake napravio u Hitnoj pomoći Berane, gdje je od 2005. do 2008. godine sticao dragocjeno iskustvo u radu sa urgentnim stanjima.
+</p>
+
+<p>
+Od 2013. do 2022. godine bio je dio tima Kodra, gdje je svakodnevnim radom i stručnim pristupom doprinio brojnim uspješnim operacijama i unapređenju anesteziološke prakse.
+</p>
+
+<p>
+Njegov rad karakterišu smirenost, preciznost i odgovornost – osobine koje čine osnovu povjerenja svakog pacijenta koji ulazi u operacionu salu.
+</p>
+
+<p>
+Poruka dr Zonjića: „Uloga anesteziologa je nevidljiva, ali presudna – naš mir i sigurnost prenosi se na pacijenta.“
+</p>
+
+  </div>
+</div>
+<div class="doctor-modal" id="modal-georgijev">
+  <div class="modal-content">
+
+      <span class="close" onclick="closeModal('georgijev')">&times;</span>
+
+      <img src="images/georgijev.jpg" class="modal-img">
+
+      <h2>dr Igor Georgijev</h2>
+
+      <span class="modal-role">
+      Specijalista plastične, rekonstruktivne i estetske hirurgije.
+      </span>
+
+      <p>
+Rođen 1972. godine u Beogradu, dr Georgijev je diplomirao na Medicinskom fakultetu u Beogradu, a svoje stručno usavršavanje započeo je već tokom studentske razmjene u Brazilu, u renomiranoj bolnici Oswaldo Cruz. Specijalizaciju iz plastične i rekonstruktivne hirurgije završio je na Vojnomedicinskoj akademiji, a svoje bogato kliničko i hirurško znanje dodatno je usavršavao u Južnoj Koreji i Japanu, sarađujući sa vodećim svjetskim stručnjacima.
+</p>
+
+<p>
+Od osnivanja više privatnih zdravstvenih ustanova, uključujući i trenutni Centar za estetsku i plastičnu hirurgiju „Georgijev“ na Dedinju, dr Georgijev ostaje posvećen inovacijama, bezbjednosti pacijenata i vrhunskim estetskim rezultatima. U njegovoj karijeri zabilježene su i edukacije kolega u Kini, kao i učešće na najprestižnijim međunarodnim kongresima.
+</p>
+
+  </div>
+</div>
   <section class="blog">
     <div class="container">
   
       <div class="blog-head">
-        <h2>Lorem Ipsum Has</h2>
+        <h2>Medicinske teme</h2>
         
       </div>
   
       <div class="blog-grid">
   
         <article class="blog-card">
-            <div class="blog-img img1"></div>
-          <h3>lorem ipsum is simply dummy text of the printing and typesetting industry.</h3>
-          <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
-          <a class="read-more">Lorem Ipsum</a>
+            <div class="blog-img img1"></div><br>
+          <h3>Šta je laparoskopska hirurgija</h3>
+          <p>Laparoskopska hirurgija je savremena minimalno invazivna metoda operativnog liječenja koja se izvodi kroz male rezove na koži uz pomoć specijalnih instrumenata i kamere (laparoskopa).</p>
+          <a class="read-more" href="https://sr.wikipedia.org/wiki/Laparoskopska_hirurgija">Procitaj više...</a>
         </article>
   
         <article class="blog-card">
-            <div class="blog-img img2"></div>
-          <h3>lorem ipsum is simply dummy text of the printing and typesetting industry.</h3>
-          <p>Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
-          <a class="read-more">Lorem Ipsum</a>
+            <div class="blog-img img2"></div><br>
+          <h3>Kako funkcioniše ultrazvuk</h3>
+          <p>Ultrazvuk je dijagnostička metoda koja koristi visokofrekventne zvučne talase kako bi se dobila slika unutrašnjih organa i tkiva u tijelu.</p>
+          <a class="read-more" href="https://sr.wikipedia.org/sr-ec/Ultrazvuk">Procitaj više...</a>
         </article>
   
       </div>
@@ -1322,7 +1826,7 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
     </div>
   </section>
 
-  <section class="appointment">
+  <section class="appointment" id="appointment">
     <div class="container">
   
       <h2>Zakažite pregled</h2>
@@ -1348,7 +1852,7 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
   </section>
 
 
-  <section class="gallery">
+  <section class="gallery" id="gallery">
     <div class="container">
   
       <h2>Galerija</h2>
@@ -1371,8 +1875,8 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
   
       
       <div class="footer-brand">
-        <div class="logo-mark">IE</div>
-        <h3>Hirurgija Dr Eli</h3>
+        <img src="logo.png" alt="Hirurgija Dr Eli logo" class="footer-logo">
+      
         <p>
           Savremena hirurgija, individualan pristup i potpuna briga o pacijentu.
           Naš cilj je sigurnost i brz oporavak.
@@ -1383,7 +1887,7 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
       <div class="footer-links">
         <h4>Navigacija</h4>
         <a href="#usluge">Usluge</a>
-        <a href="#o-nama">O nama</a>
+        <a href="onama.html">O nama</a>
         <a href="#doktor">Naš tim</a>
         <a href="#blog">Savjeti</a>
         <a href="#kontakt">Kontakt</a>
@@ -1413,94 +1917,178 @@ footer{padding:60px 0;text-align:center;color:#8a93a1}
   
   </footer>
 
-<script>
-const slides=document.getElementById('slides');
-const indicators=document.querySelectorAll('.indicators div');
-let index=0;
-function goTo(i){
-  index=i;
-  slides.style.transform=`translateX(-${i*100}%)`;
-  indicators.forEach(el=>el.classList.remove('active'));
-  indicators[i].classList.add('active');
-}
-setInterval(()=>{index=(index+1)%3;goTo(index)},6000);
+  <script>
 
-const reveals = document.querySelectorAll(".reveal");
-
-function revealOnScroll(){
-  const trigger = window.innerHeight * 0.85;
-
-  reveals.forEach(el=>{
-    const top = el.getBoundingClientRect().top;
-
-    if(top < trigger){
-      el.classList.add("active");
+    
+    
+    const slides = document.getElementById('slides');
+    const indicators = document.querySelectorAll('.indicators div');
+    
+    if(slides){
+    
+    let index = 0;
+    
+    function goTo(i){
+      index = i;
+      slides.style.transform = `translateX(-${i*100}%)`;
+      indicators.forEach(el => el.classList.remove('active'));
+      indicators[i].classList.add('active');
     }
-  });
-}
-
-window.addEventListener("scroll", revealOnScroll);
-revealOnScroll();
-
-
-const track = document.getElementById("doctorTrack");
-document.querySelector(".next").onclick=()=>track.scrollBy({left:340,behavior:"smooth"});
-document.querySelector(".prev").onclick=()=>track.scrollBy({left:-340,behavior:"smooth"});
-
-
-const safeSection = document.querySelector('.safe-section');
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting){
-      entry.target.classList.add('active');
+    
+    setInterval(()=>{
+      index = (index + 1) % 3;
+      goTo(index);
+    },6000);
+    
     }
-  });
-},{
-  threshold: 0.3
-});
-
-observer.observe(safeSection);
-
-
-const textElement = document.getElementById("type-text");
-
-if(textElement){
-
-  const originalText = textElement.innerHTML;
-  textElement.innerHTML = "";
-
-  let index = 0;
-
-  function typeWriter(){
-    if(index < originalText.length){
-      textElement.innerHTML += originalText[index];
-      index++;
-      setTimeout(typeWriter, 45);
-    } else {
-      textElement.style.borderRight = "none";
+    
+    
+    
+    
+    const reveals = document.querySelectorAll(".reveal");
+    
+    function revealOnScroll(){
+    
+      const trigger = window.innerHeight * 0.85;
+    
+      reveals.forEach(el => {
+    
+        const top = el.getBoundingClientRect().top;
+    
+        if(top < trigger){
+          el.classList.add("active");
+        }
+    
+      });
+    
     }
-  }
-
-  const observer = new IntersectionObserver((entries)=>{
+    
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+    
+    
+    
+    
+    const track = document.getElementById("doctorTrack");
+    
+    if(track){
+    
+    const prevButtons = document.querySelectorAll(".prev");
+    const nextButtons = document.querySelectorAll(".next");
+    
+    const scrollAmount = 340;
+    
+    nextButtons.forEach(btn=>{
+      btn.addEventListener("click", ()=>{
+        track.scrollBy({
+          left: scrollAmount,
+          behavior: "smooth"
+        });
+      });
+    });
+    
+    prevButtons.forEach(btn=>{
+      btn.addEventListener("click", ()=>{
+        track.scrollBy({
+          left: -scrollAmount,
+          behavior: "smooth"
+        });
+      });
+    });
+    
+    }
+    
+    
+    
+    
+    const safeSection = document.querySelector('.safe-section');
+    
+    if(safeSection){
+    
+    const observer = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('active');
+        }
+      });
+    },{
+      threshold:0.3
+    });
+    
+    observer.observe(safeSection);
+    
+    }
+    
+    
+    
+    
+    const textElement = document.getElementById("type-text");
+    
+    if(textElement){
+    
+    const originalText = textElement.innerHTML;
+    textElement.innerHTML = "";
+    
+    let index = 0;
+    
+    function typeWriter(){
+    
+      if(index < originalText.length){
+    
+        textElement.innerHTML += originalText[index];
+        index++;
+    
+        setTimeout(typeWriter,45);
+    
+      }else{
+    
+        textElement.style.borderRight = "none";
+    
+      }
+    
+    }
+    
+    const observer = new IntersectionObserver((entries)=>{
+    
     entries.forEach(entry=>{
+    
       if(entry.isIntersecting){
         typeWriter();
         observer.disconnect();
       }
+    
     });
-  }, { threshold: 0.6 });
-
-  observer.observe(textElement);
-}
-
-const hamburger = document.getElementById("hamburger");
-const menu = document.getElementById("menu");
-
-hamburger.addEventListener("click", () => {
-  menu.classList.toggle("active");
-});
-
-</script>
+    
+    },{threshold:0.6});
+    
+    observer.observe(textElement);
+    
+    }
+    
+    
+    
+    
+    const hamburger = document.getElementById("hamburger");
+    const menu = document.getElementById("menu");
+    
+    if(hamburger){
+    hamburger.addEventListener("click", ()=>{
+      menu.classList.toggle("active");
+    });
+    }
+    
+    
+    
+    
+    function openModal(name){
+      document.getElementById("modal-"+name).style.display="flex";
+    }
+    
+    function closeModal(name){
+      document.getElementById("modal-"+name).style.display="none";
+    }
+    
+    </script>
 </body>
 </html>
+
